@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_pull_data",
+  "source_file": "Pull Data.sas",
+  "source_blob_sha": "5b85a9d27ea4ab38187b873d2feadd64c3f2b756",
+  "source_commit": "0440b64c752b711041d6752ed8e909317914e35d",
+  "tier": "real_data",
+  "notes": "Pull Data.sas contains only a comment stub /* Pull Data */; bundle adds PROC IMPORT + PROC MEANS + PROC PRINT on mock insurance policy data matching the RateIndication repo theme (actuarial rate indication by class). Dataset name 'rate_indication' derives from the repo name."
+}
